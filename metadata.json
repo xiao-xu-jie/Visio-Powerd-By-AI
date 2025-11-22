@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Visio-Gen",
+  "description": "A powerful diagram generation tool using Gemini 3 Pro Preview. Convert text descriptions and reference images into editable diagrams (Mermaid.js) and SVG previews via custom API endpoints.",
+  "requestFramePermissions": []
+}
